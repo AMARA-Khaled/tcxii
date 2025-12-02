@@ -3,6 +3,13 @@ import type { Metadata } from "next"
 import { Geist, Geist_Mono } from "next/font/google"
 import { Jura } from "next/font/google"
 import "./globals.css"
+import localFont from "next/font/local"
+
+const unisonPro = localFont({
+  src: '../public/fonts/Unison Pro Bold Round.woff2',
+   variable: '--font-unison-pro',
+  display: 'swap',
+})
 
 const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
@@ -42,7 +49,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={jura.variable}>
+    <html lang="en" className={`${jura.variable} ${unisonPro.variable}`}>
       <body className={`font-sans antialiased`}>
         {children}
       </body>

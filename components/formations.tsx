@@ -14,7 +14,7 @@ export default function Formations() {
                 <div className="text-center mb-16">
                     <h2
                         className="text-3xl md:text-7xl font-black "
-                        style={{ fontFamily: "'Unison Pro', sans-serif" }}
+                        style={{ fontFamily: "'UnisonPro', sans-serif" }}
                     >
                         FORMATIONS
                         <div className="absolute -bottom-2 left-0 right-0 h-2 bg-[#FF3333]"></div>

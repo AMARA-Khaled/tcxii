@@ -31,7 +31,7 @@ export default function LandingPage() {
           <div className="mt-18 ml-1 ">
             <p
               className="text-xl md:text-3xl font-bold tracking-widest uppercase leading-tight"
-              style={{ fontFamily: "'Unison Pro', sans-serif", letterSpacing: '-0.7px' }}
+              style={{ fontFamily: "'unisonPro', sans-serif", letterSpacing: '-0.7px' }}
             >
               À L'ÉCOLE NATIONALE
               <br />
@@ -41,7 +41,7 @@ export default function LandingPage() {
 
           {/* Date */}
           <div className="mt-6 ml-1">
-            <p style={{ fontSize: '26px', fontFamily: "'Unison Pro', sans-serif" }}>
+            <p style={{ fontSize: '26px', fontFamily: "'jura', sans-serif" }}>
               du 12 au 14 décembre 2025
             </p>
           </div>

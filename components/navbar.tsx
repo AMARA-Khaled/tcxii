@@ -11,7 +11,7 @@ export default function Navbar() {
             </div>
 
             {/* Navigation */}
-            <nav className="hidden lg:flex gap-12 text-lg font-semibold tracking-wider" style={{ fontFamily: "'Unison Pro', sans-serif" }}>
+            <nav className="hidden lg:flex gap-12 text-lg font-semibold tracking-wider" style={{ fontFamily: "'jura', sans-serif" }}>
                 <a href="#" className="hover:text-red-400 transition-colors">
                     Accueil
                 </a>
@@ -29,7 +29,7 @@ export default function Navbar() {
             {/* CTA Button */}
             <button
                 className="px-8 py-4 font-bold text-base tracking-wider hover:scale-105 transition-transform bg-[#FF3333] text-white border-2 border-white"
-                style={{ fontFamily: "'Unison Pro', sans-serif" }}
+                style={{ fontFamily: "'Jura', sans-serif" }}
             >
                 JE VEUX M'INSCRIRE →
             </button>
