@@ -7,7 +7,7 @@ export default function LandingPage() {
   return (
     <div className="relative w-full min-h-screen overflow-hidden bg-[#0033FF] text-white selection:bg-red-500 selection:text-white">
       {/* Background Elements */}
-      <div className="scanlines absolute inset-0 pointer-events-none z-10 opacity-10" />
+     
 
       {/* Header with Navigation */}
       <Navbar />

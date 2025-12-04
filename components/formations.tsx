@@ -6,7 +6,6 @@ export default function Formations() {
     return (
         <section className="relative w-full min-h-screen bg-[#0033FF] text-white py-20 px-6 md:px-12 overflow-hidden">
             {/* Scanlines effect */}
-            <div className="scanlines absolute inset-0 pointer-events-none z-10 opacity-10" />
 
             {/* Main Content */}
             <div className="relative z-20 max-w-[1400px] mx-auto">

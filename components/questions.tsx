@@ -6,8 +6,7 @@ export default function Questions() {
     return (
         <section className="relative w-full  bg-[#0033FF] text-white  px-6 md:px-12 overflow-hidden">
             {/* Scanlines effect */}
-            <div className="scanlines absolute inset-0 pointer-events-none z-10 opacity-10" />
-
+         
             {/* Main Content */}
             <div className="relative z-20 max-w-[1400px] mx-auto mb-20">
                 {/* Title */}
