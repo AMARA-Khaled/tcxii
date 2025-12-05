@@ -124,6 +124,7 @@
   * {
     @apply border-border outline-ring/50;
   }
+
   body {
     @apply bg-background text-foreground;
   }
@@ -135,22 +136,27 @@
     clip-path: inset(40% 0 61% 0);
     transform: translateX(-2px) translateY(-2px);
   }
+
   20% {
     clip-path: inset(92% 0 1% 0);
     transform: translateX(2px) translateY(2px);
   }
+
   40% {
     clip-path: inset(43% 0 1% 0);
     transform: translateX(-2px) translateY(2px);
   }
+
   60% {
     clip-path: inset(25% 0 58% 0);
     transform: translateX(2px) translateY(-2px);
   }
+
   80% {
     clip-path: inset(54% 0 7% 0);
     transform: translateX(-2px) translateY(-2px);
   }
+
   100% {
     clip-path: inset(58% 0 43% 0);
     transform: translateX(2px) translateY(2px);
@@ -161,12 +167,14 @@
   0% {
     background-position: 0 0;
   }
+
   100% {
     background-position: 0 8px;
   }
 }
 
 @keyframes vhs-flicker {
+
   0%,
   19%,
   21%,
@@ -177,6 +185,7 @@
   100% {
     opacity: 1;
   }
+
   20%,
   24%,
   55% {
@@ -188,9 +197,11 @@
   0% {
     filter: none;
   }
+
   50% {
     filter: drop-shadow(-2px 0 0 #ff00ff) drop-shadow(2px 0 0 #00ffff);
   }
+
   100% {
     filter: none;
   }
@@ -200,6 +211,7 @@
   0% {
     width: 0%;
   }
+
   100% {
     width: 100%;
   }
@@ -210,6 +222,7 @@
     opacity: 0;
     transform: scale(0.9);
   }
+
   100% {
     opacity: 1;
     transform: scale(1);
@@ -220,6 +233,7 @@
   0% {
     opacity: 1;
   }
+
   100% {
     opacity: 0;
   }
@@ -231,13 +245,11 @@
 
 .scanlines {
   animation: scanlines 0.15s linear infinite;
-  background-image: repeating-linear-gradient(
-    0deg,
-    rgba(0, 0, 0, 0.15),
-    rgba(0, 0, 0, 0.15) 1px,
-    transparent 1px,
-    transparent 2px
-  );
+  background-image: repeating-linear-gradient(0deg,
+      rgba(0, 0, 0, 0.15),
+      rgba(0, 0, 0, 0.15) 1px,
+      transparent 1px,
+      transparent 2px);
 }
 
 .vhs-flicker {
@@ -249,10 +261,12 @@
 }
 
 @keyframes pixel-pulse {
+
   0%,
   100% {
     opacity: 1;
   }
+
   50% {
     opacity: 0.6;
   }
@@ -260,4 +274,200 @@
 
 .pixel-pulse {
   animation: pixel-pulse 0.8s infinite;
+}
+
+/* Marquee scrolling text animations */
+@keyframes scroll-left {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes scroll-right {
+  0% {
+    transform: translateX(-50%);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.animate-scroll-left {
+  animation: scroll-left 25s linear infinite;
+}
+
+.animate-scroll-right {
+  animation: scroll-right 25s linear infinite;
+}
+
+/* CRT TV Effects */
+@keyframes channel-change {
+  0% {
+    opacity: 0;
+    transform: scaleY(0.02) scaleX(1.2);
+    filter: brightness(3);
+  }
+
+  15% {
+    opacity: 1;
+    transform: scaleY(0.1) scaleX(1.1);
+    filter: brightness(2);
+  }
+
+  30% {
+    transform: scaleY(1.3) scaleX(0.95);
+    filter: brightness(1.5);
+  }
+
+  50% {
+    transform: scaleY(0.9) scaleX(1.02);
+    filter: brightness(1.2);
+  }
+
+  70% {
+    transform: scaleY(1.05) scaleX(0.99);
+    filter: brightness(1.1);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scaleY(1) scaleX(1);
+    filter: brightness(1);
+  }
+}
+
+.channel-change {
+  animation: channel-change 0.4s ease-out;
+}
+
+/* CRT screen glow and curvature */
+.crt-screen {
+  background: linear-gradient(135deg,
+      rgba(0, 0, 0, 0.9) 0%,
+      rgba(10, 10, 30, 0.95) 50%,
+      rgba(0, 0, 0, 0.9) 100%);
+  box-shadow:
+    inset 0 0 100px rgba(0, 0, 0, 0.7),
+    inset 0 0 20px rgba(0, 0, 0, 0.5),
+    0 0 15px rgba(100, 200, 255, 0.15);
+  border-radius: 15px;
+}
+
+/* CRT text phosphor glow */
+.crt-text {
+  text-shadow:
+    0 0 2px currentColor,
+    0 0 5px currentColor,
+    0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+/* Static noise overlay */
+@keyframes static-noise {
+
+  0%,
+  100% {
+    background-position: 0 0;
+  }
+
+  10% {
+    background-position: -5% -10%;
+  }
+
+  20% {
+    background-position: -15% 5%;
+  }
+
+  30% {
+    background-position: 7% -25%;
+  }
+
+  40% {
+    background-position: -5% 25%;
+  }
+
+  50% {
+    background-position: -15% 10%;
+  }
+
+  60% {
+    background-position: 15% 0%;
+  }
+
+  70% {
+    background-position: 0% 15%;
+  }
+
+  80% {
+    background-position: 3% 35%;
+  }
+
+  90% {
+    background-position: -10% 10%;
+  }
+}
+
+.tv-static {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  animation: static-noise 0.5s steps(10) infinite;
+  opacity: 0.03;
+}
+
+/* Horizontal sync distortion */
+@keyframes h-sync {
+
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+
+  25% {
+    transform: translateX(-1px);
+  }
+
+  50% {
+    transform: translateX(1px);
+  }
+
+  75% {
+    transform: translateX(-0.5px);
+  }
+}
+
+.h-sync {
+  animation: h-sync 0.1s infinite;
+}
+
+/* Subtle screen flicker for TV */
+@keyframes tv-flicker {
+
+  0%,
+  19.999%,
+  22%,
+  62.999%,
+  64%,
+  64.999%,
+  70%,
+  100% {
+    opacity: 1;
+    filter: brightness(1);
+  }
+
+  20%,
+  21.999%,
+  63%,
+  63.999%,
+  65%,
+  69.999% {
+    opacity: 0.95;
+    filter: brightness(0.9);
+  }
+}
+
+.tv-flicker {
+  animation: tv-flicker 3s infinite;
 }

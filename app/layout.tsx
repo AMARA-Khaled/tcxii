@@ -7,7 +7,7 @@ import localFont from "next/font/local"
 
 const unisonPro = localFont({
   src: '../public/fonts/Unison Pro Bold Round.woff2',
-   variable: '--font-unison-pro',
+  variable: '--font-unison-pro',
   display: 'swap',
 })
 
@@ -50,7 +50,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${jura.variable} ${unisonPro.variable}`}>
-      <body className={`font-sans antialiased`}>
+      <body className={`font-sans `}>
         {children}
       </body>
     </html>

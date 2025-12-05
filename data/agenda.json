@@ -1,0 +1,187 @@
+{
+    "days": [
+        {
+            "id": 1,
+            "title": "DAY ONE",
+            "date": "VENDREDI 19 NOVEMBRE",
+            "events": [
+                {
+                    "time": "8H",
+                    "title": "CHECK-IN"
+                },
+                {
+                    "time": "9H",
+                    "title": "CÉRÉMONIE"
+                },
+                {
+                    "time": "10H",
+                    "title": "TEAMBUILDING"
+                },
+                {
+                    "time": "11H",
+                    "title": "FORMATION"
+                },
+                {
+                    "time": "12H",
+                    "title": "PAUSE DEJ"
+                },
+                {
+                    "time": "13H",
+                    "title": "FORMATION"
+                },
+                {
+                    "time": "8H",
+                    "title": "PAUSE CAFÉ",
+                    "column": 2
+                },
+                {
+                    "time": "9H",
+                    "title": "ANNONCE CAHIER DE CHARGE",
+                    "column": 2
+                },
+                {
+                    "time": "10H",
+                    "title": "KICK OFF",
+                    "column": 2
+                },
+                {
+                    "time": "8H",
+                    "title": "PAUSE DINER",
+                    "column": 2
+                },
+                {
+                    "time": "9H",
+                    "title": "HACK",
+                    "column": 2
+                },
+                {
+                    "time": "9H",
+                    "title": "PAUSE CAFÉ",
+                    "column": 2
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "DAY TWO",
+            "date": "SAMEDI 20 NOVEMBRE",
+            "events": [
+                {
+                    "time": "8H",
+                    "title": "RÉVEIL"
+                },
+                {
+                    "time": "9H",
+                    "title": "HACK"
+                },
+                {
+                    "time": "10H",
+                    "title": "PAUSE CAFÉ"
+                },
+                {
+                    "time": "11H",
+                    "title": "HACK"
+                },
+                {
+                    "time": "12H",
+                    "title": "PAUSE DEJ"
+                },
+                {
+                    "time": "13H",
+                    "title": "HACK"
+                },
+                {
+                    "time": "14H",
+                    "title": "PAUSE CAFÉ",
+                    "column": 2
+                },
+                {
+                    "time": "15H",
+                    "title": "HACK",
+                    "column": 2
+                },
+                {
+                    "time": "18H",
+                    "title": "PAUSE DINER",
+                    "column": 2
+                },
+                {
+                    "time": "20H",
+                    "title": "HACK",
+                    "column": 2
+                },
+                {
+                    "time": "23H",
+                    "title": "PAUSE CAFÉ",
+                    "column": 2
+                },
+                {
+                    "time": "00H",
+                    "title": "HACK ALL NIGHT",
+                    "column": 2
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "title": "DAY THREE",
+            "date": "DIMANCHE 21 NOVEMBRE",
+            "events": [
+                {
+                    "time": "6H",
+                    "title": "RÉVEIL"
+                },
+                {
+                    "time": "7H",
+                    "title": "PAUSE CAFÉ"
+                },
+                {
+                    "time": "8H",
+                    "title": "DERNIERS AJUSTEMENTS"
+                },
+                {
+                    "time": "9H",
+                    "title": "SOUMISSION"
+                },
+                {
+                    "time": "10H",
+                    "title": "PAUSE"
+                },
+                {
+                    "time": "11H",
+                    "title": "PRÉSENTATIONS"
+                },
+                {
+                    "time": "12H",
+                    "title": "DÉLIBÉRATION",
+                    "column": 2
+                },
+                {
+                    "time": "13H",
+                    "title": "PAUSE DEJ",
+                    "column": 2
+                },
+                {
+                    "time": "14H",
+                    "title": "RÉSULTATS",
+                    "column": 2
+                },
+                {
+                    "time": "15H",
+                    "title": "CÉRÉMONIE DE CLÔTURE",
+                    "column": 2
+                },
+                {
+                    "time": "16H",
+                    "title": "PHOTOS",
+                    "column": 2
+                },
+                {
+                    "time": "17H",
+                    "title": "DÉPART",
+                    "column": 2
+                }
+            ]
+        }
+    ]
+}
