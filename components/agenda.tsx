@@ -10,8 +10,8 @@ const AUTO_SWITCH_INTERVAL = 8000; // 8 seconds
 // Marquee band component
 const MarqueeBand = ({
   direction = "left",
-  speed = 25,
-  opacity = 0.15,
+  speed = 15,
+  opacity = 0.35,
 }: {
   direction?: "left" | "right";
   speed?: number;
@@ -203,23 +203,31 @@ export const Agenda = () => {
   return (
     <section className="relative w-full min-h-screen bg-[#003fef] text-white py-12 md:py-20 overflow-hidden">
       {/* Scrolling text bands background */}
-      <div className="absolute inset-0 flex flex-col justify-center pointer-events-none select-none z-0">
+      <div className="absolute inset-0 flex flex-col justify-center pointer-events-none select-none z-10">
         <MarqueeBand direction="left" speed={40} opacity={0.08} />
         <MarqueeBand direction="right" speed={28} opacity={0.12} />
         <MarqueeBand direction="left" speed={35} opacity={0.06} />
         <MarqueeBand direction="right" speed={37} opacity={0.1} />
         <MarqueeBand direction="left" speed={45} opacity={0.07} />
+        {/* Additional lines */}
+        <MarqueeBand direction="right" speed={32} opacity={0.09} />
+        <MarqueeBand direction="left" speed={38} opacity={0.05} />
+        <MarqueeBand direction="right" speed={42} opacity={0.08} />
+        <MarqueeBand direction="left" speed={30} opacity={0.06} />
       </div>
 
       {/* Content */}
       <div className="relative z-10 max-w-[1400px] mx-auto px-4 md:px-12">
         {/* Title */}
-        <h2
-          className="text-4xl md:text-6xl lg:text-7xl font-black text-center mb-8 md:mb-16"
-          style={{ fontFamily: "'UnisonPro', sans-serif" }}
-        >
-          AGENDA
-        </h2>
+        <div className="text-center mb-8 md:mb-16">
+          <h2
+            className="text-4xl md:text-6xl lg:text-7xl font-black inline-block relative"
+            style={{ fontFamily: "'UnisonPro', sans-serif" }}
+          >
+            AGENDA
+            <div className="absolute -bottom-2 left-0 right-0 h-3 md:h-4 bg-[#FF3333] -rotate-1 -z-10"></div>
+          </h2>
+        </div>
 
         {/* TV Container */}
         <div className="relative flex justify-center items-center">

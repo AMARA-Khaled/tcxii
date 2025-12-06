@@ -10,7 +10,7 @@ export default function Formations() {
                 {/* Title */}
                 <div className="text-center mb-12 md:mb-24 relative z-30 px-4">
                     <h2
-                        className="text-5xl md:text-7xl lg:text-8xl font-black inline-block relative"
+                        className="text-3xl sm:text-5xl md:text-7xl lg:text-8xl font-black inline-block relative"
                         style={{ fontFamily: "'UnisonPro', sans-serif" }}
                     >
                         FORMATIONS

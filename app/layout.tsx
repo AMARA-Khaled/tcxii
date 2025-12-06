@@ -21,9 +21,8 @@ const jura = Jura({
 })
 
 export const metadata: Metadata = {
-  title: "v0 App",
-  description: "Created with v0",
-  generator: "v0.app",
+  title: "Training Camp XII",
+  description: "Training Camp XII",
   icons: {
     icon: [
       {
@@ -49,8 +48,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${jura.variable} ${unisonPro.variable}`}>
-      <body className={`font-sans `}>
+    <html lang="en" className={`${jura.variable} ${unisonPro.variable}`} suppressHydrationWarning>
+      <body className={`font-sans `} suppressHydrationWarning>
         {children}
       </body>
     </html>

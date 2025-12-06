@@ -5,7 +5,7 @@ import Image from "next/image"
 export default function Sponsors() {
     return (
         <section className="relative w-full min-h-screen bg-[#0033FF] text-white py-20 px-6 md:px-12 overflow-hidden">
-            {/* Scanlines effect */}  
+            {/* Scanlines effect */}
             {/* Lightning bolts background */}
             <div className="absolute inset-0 z-0 pointer-events-none">
                 {/* Center lightning - hidden on mobile */}
@@ -45,9 +45,10 @@ export default function Sponsors() {
                 {/* Title */}
                 <div className="text-center mb-16">
                     <h2
-                        className="text-4xl md:text-6xl font-black font-unison" style={{ fontFamily: "'UnisonPro', sans-serif" }}
+                        className="text-4xl md:text-6xl font-black font-unison inline-block relative" style={{ fontFamily: "'UnisonPro', sans-serif" }}
                     >
                         NOS SPONSORS
+                        <div className="absolute -bottom-2 left-0 right-0 h-3 md:h-4 bg-[#FF3333] -rotate-1 -z-10"></div>
                     </h2>
                 </div>
 
