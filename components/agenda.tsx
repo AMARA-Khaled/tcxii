@@ -101,19 +101,19 @@ const TVContent = ({
 
   return (
     <div
-      className={`relative w-full h-full p-2 md:p-5 lg:p-6 flex flex-col justify-center ${isChanging ? "channel-change" : ""}`}
+      className={`relative w-full h-full p-1.5 md:p-5 lg:p-6 flex flex-col justify-center ${isChanging ? "channel-change" : ""}`}
     >
       {/* Date header */}
       <div className="text-center mb-1 md:mb-4">
         <p
-          className="text-[#888] text-xs md:text-lg lg:text-xl tracking-widest crt-text"
+          className="text-[#888] text-[11px] md:text-lg lg:text-xl tracking-widest crt-text"
           style={{ fontFamily: "'Jura', sans-serif" }}
         >
           {day.date}
         </p>
         <div className="mt-0.5 md:mt-2">
           <span
-            className="inline-block bg-[#ff2d2d] text-white text-xs md:text-base px-2 md:px-4 py-0.5 md:py-1 font-bold tracking-wider"
+            className="inline-block bg-[#ff2d2d] text-white text-[10px] md:text-base px-2 md:px-4 py-0.5 md:py-1 font-bold tracking-wider"
             style={{ fontFamily: "'Jura', sans-serif" }}
           >
             {day.title}
@@ -122,19 +122,19 @@ const TVContent = ({
       </div>
 
       {/* Events grid */}
-      <div className="grid grid-cols-2 gap-x-2 md:gap-x-6 lg:gap-x-10 gap-y-0.5 md:gap-y-2.5 text-white">
+      <div className="grid grid-cols-2 gap-x-1 md:gap-x-6 lg:gap-x-10 gap-y-0.5 md:gap-y-2.5 text-white">
         {/* Left column */}
         <div className="space-y-0.5 md:space-y-2.5">
           {leftColumnEvents.map((event, idx) => (
             <div key={idx} className="flex items-start gap-1 md:gap-2 crt-text">
               <span
-                className="text-[#ff2d2d] font-bold text-[10px] md:text-base lg:text-lg shrink-0"
+                className="text-[#ff2d2d] font-bold text-[8px] md:text-base lg:text-lg shrink-0 leading-tight"
                 style={{ fontFamily: "'Jura', sans-serif" }}
               >
                 {event.time}
               </span>
               <span
-                className="text-white text-[10px] md:text-base lg:text-lg font-medium leading-tight"
+                className="text-white text-[8px] md:text-base lg:text-lg font-medium leading-tight whitespace-nowrap overflow-hidden text-ellipsis max-w-full"
                 style={{ fontFamily: "'Jura', sans-serif" }}
               >
                 {event.title}
@@ -148,13 +148,13 @@ const TVContent = ({
           {rightColumnEvents.map((event, idx) => (
             <div key={idx} className="flex items-start gap-1 md:gap-2 crt-text">
               <span
-                className="text-[#ff2d2d] font-bold text-[10px] md:text-base lg:text-lg shrink-0"
+                className="text-[#ff2d2d] font-bold text-[8px] md:text-base lg:text-lg shrink-0 leading-tight"
                 style={{ fontFamily: "'Jura', sans-serif" }}
               >
                 {event.time}
               </span>
               <span
-                className="text-white text-[10px] md:text-base lg:text-lg font-medium leading-tight"
+                className="text-white text-[8px] md:text-base lg:text-lg font-medium leading-tight whitespace-nowrap overflow-hidden text-ellipsis max-w-full"
                 style={{ fontFamily: "'Jura', sans-serif" }}
               >
                 {event.title}
@@ -252,14 +252,7 @@ export const Agenda = () => {
 
               {/* Content Layer - Positioned for text alignment */}
               <div
-                className="absolute z-0 overflow-hidden"
-                style={{
-                  top: "8.5%",
-                  left: "8.5%",
-                  width: "56%",
-                  height: "66%",
-                  borderRadius: "8px",
-                }}
+                className="absolute z-0 overflow-hidden top-[12%] left-[12%] w-[50%] h-[66%] rounded-lg"
               >
                 {/* Actual content */}
                 <div className="relative w-full h-full h-sync">
