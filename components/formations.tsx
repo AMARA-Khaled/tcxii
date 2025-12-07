@@ -4,78 +4,82 @@ import Image from "next/image"
 
 export default function Formations() {
     return (
-        <section className="relative w-full min-h-screen bg-[#0033FF] text-white py-12 md:py-20 overflow-hidden flex flex-col justify-center">
-            {/* Main Content */}
-            <div className="relative z-20 w-full max-w-[1400px] mx-auto px-0 md:px-8">
-                {/* Title */}
-                <div className="text-center mb-12 md:mb-24 relative z-30 px-4">
+        <section className="relative w-full min-h-screen bg-[#0033FF] text-white py-12 md:py-20 overflow-hidden flex flex-col items-center justify-center">
+
+            {/* Main Container constrained to keep elements grouped like the image */}
+            <div className="relative w-full max-w-[1200px] mx-auto px-4 flex flex-col items-center">
+
+                {/* --- 1. TITLE --- */}
+                <div className="relative z-40 text-center mb-1 md:mb-2">
                     <h2
-                        className="text-3xl sm:text-5xl md:text-7xl lg:text-8xl font-black inline-block relative"
+                        className="text-3xl md:text-5xl lg:text-7xl font-black inline-block relative uppercase"
                         style={{ fontFamily: "'UnisonPro', sans-serif" }}
                     >
                         FORMATIONS
-                        <div className="absolute -bottom-2 left-0 right-0 h-3 md:h-4 bg-[#FF3333] -rotate-1 -z-10"></div>
+                        {/* Red underline effect */}
+                        <div className="absolute -bottom-2 left-0 right-0 h-2 md:h-4 bg-[#FF3333] -rotate-1 -z-10"></div>
                     </h2>
                 </div>
 
-                {/* Formation Layout */}
-                <div className="relative flex flex-col md:block items-center justify-center min-h-[500px] md:min-h-[700px]">
+                {/* --- COMPOSITION AREA (Star, Book, Megaphone, CD) --- */}
+                <div className="relative w-full flex justify-center items-center mt-2 md:mt-6 min-h-[400px] md:min-h-[600px]">
 
-                    {/* Megaphone - Mobile: Top Left, Desktop: Absolute Left */}
-                    <div className="absolute -top-12 -left-4 md:top-1/2 md:-translate-y-1/2 md:left-0 lg:left-10 w-36 md:w-64 lg:w-80 z-10 transform -rotate-12 md:rotate-0">
+                    {/* --- 2. MEGAPHONE (Left Side) --- */}
+                    {/* Positioned absolute to the left edge of the viewport */}
+                    <div className="absolute left-[calc(50%_-_50vw)] -translate-x-1/3 top-[-5%] md:top-[15%] z-30 w-48 sm:w-64 md:w-80 lg:w-96 transform -rotate-12">
                         <Image
                             src="/images/megaphone.png"
                             alt="Megaphone"
                             width={500}
                             height={900}
-                            className="w-full h-auto drop-shadow-xl"
+
                         />
                     </div>
 
-                    {/* Center: Star (behind) + Book (front) */}
-                    <div className="relative flex items-center justify-center w-full mt-8 md:mt-0 z-20">
-                        {/* Star Background - centered behind book */}
-                        <div className="absolute inset-0 flex items-center justify-center z-0">
-                            <div className="w-[350px] md:w-[650px] lg:w-[900px]" style={{ animation: "spin 20s linear infinite" }}>
-                                <Image
-                                    src="/images/star.png"
-                                    alt="Star"
-                                    width={900}
-                                    height={900}
-                                    className="w-full h-auto opacity-90"
-                                />
-                            </div>
-                        </div>
-
-                        {/* Book - Front and centered */}
-                        <div className="relative z-30 w-[85vw] max-w-[380px] md:max-w-none md:w-[500px] lg:w-[700px] transition-transform duration-500 hover:scale-105">
+                    {/* --- 3. STAR (Background Center) --- */}
+                    {/* Centered behind the book */}
+                    <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10 w-[110%] sm:w-[120%] max-w-[700px] md:max-w-[800px] lg:max-w-[1000px]">
+                        <div className="w-full h-full animate-[spin_20s_linear_infinite]">
                             <Image
-                                src="/images/book.png"
-                                alt="Formation Book"
-                                width={800}
-                                height={1000}
-                                className="w-full h-auto drop-shadow-2xl"
-                                priority
+                                src="/images/star.png"
+                                alt="Star Background"
+                                width={900}
+                                height={900}
+                                className="w-full h-auto opacity-100" // Opacity set to 100 to match the vibrant red in image
                             />
                         </div>
                     </div>
 
-                    {/* CD - Mobile: Bottom Right, Desktop: Absolute Right */}
-                    <div className="absolute -bottom-16 -right-6 md:bottom-10 md:right-0 lg:right-10 w-32 md:w-48 lg:w-60 z-30">
-                        <div className="w-full h-full" style={{ animation: "spin 10s linear infinite" }}>
+                    {/* --- 4. BOOK (Center Foreground) --- */}
+                    {/* The main focal point */}
+                    <div className="relative z-20 w-[100vw] max-w-[500px] md:max-w-[550px] lg:max-w-[700px] transition-transform duration-500 hover:scale-105">
+                        <Image
+                            src="/images/book.png"
+                            alt="Formation Book"
+                            width={800}
+                            height={1000}
+                            className="w-full h-auto drop-shadow-2xl"
+                            priority
+                        />
+                    </div>
+
+                    {/* --- 5. CD (Bottom Right) --- */}
+                    {/* Positioned absolute bottom right, slightly overlapping */}
+                    <div className="absolute right-[-20px] -bottom-10 md:right-[-40px] md:bottom-10 lg:right-10 z-30 w-64 sm:w-96 md:w-60 lg:w-72">
+                        {/* Added a slight rotation to mimic the perspective 'lying flat' look if possible, or keep spin */}
+                        <div className="w-full h-full animate-[spin_10s_linear_infinite]">
                             <Image
                                 src="/images/cd.png"
                                 alt="CD"
                                 width={300}
                                 height={300}
-                                className="w-full h-auto drop-shadow-lg"
+                                className="w-full h-auto drop-shadow-xl"
                             />
                         </div>
                     </div>
+
                 </div>
             </div>
-
-
         </section>
     )
 }
