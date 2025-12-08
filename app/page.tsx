@@ -82,7 +82,7 @@ export default function Home() {
       {/* Main Snap Container */}
       <main
         ref={mainRef}
-        className="h-screen w-full overflow-y-scroll snap-y snap-mandatory scroll-smooth [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none] relative overflow-visible"
+        className="h-screen max-h-screen w-full overflow-y-scroll overflow-x-hidden snap-y snap-mandatory overscroll-y-contain scroll-smooth [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none] relative overflow-visible"
       >
         <section id="hero" className="snap-start snap-always shrink-0 h-screen w-full overflow-visible">
           <Hero />
@@ -93,7 +93,7 @@ export default function Home() {
         <section id="agenda" className="snap-start snap-always shrink-0 h-screen w-full overflow-visible">
           <Agenda />
         </section>
-        <section id="qa" className="snap-start snap-always shrink-0 h-screen w-full overflow-visible">
+        <section id="qa" className="snap-start snap-always shrink-0 h-screen w-full overflow-visible pt-6 md:pt-10">
           <Questions />
         </section>
         <section id="sponsors" className="snap-start snap-always shrink-0 h-screen w-full overflow-visible">
