@@ -219,7 +219,7 @@ export const Agenda = () => {
       {/* Content */}
       <div className="relative z-10 max-w-[1400px] mx-auto px-4 md:px-12">
         {/* Title */}
-        <div className="text-center mb-8 md:mb-16">
+        <div className="text-center mb-8 md:mb-16 relative z-30">
           <h2
             className="text-4xl md:text-6xl lg:text-7xl font-black inline-block relative"
             style={{ fontFamily: "'UnisonPro', sans-serif" }}

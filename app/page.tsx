@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef } from "react"
 import Hero from "@/components/hero"
 import Formations from "@/components/formations"
+import Flashback from "@/components/flashback"
 import Questions from "@/components/questions"
 import Footer from "@/components/footer"
 import Sponsors from "@/components/sponsors"
@@ -12,6 +13,7 @@ const SECTIONS = [
   { id: "hero", label: "Accueil" },
   { id: "formations", label: "Formations" },
   { id: "agenda", label: "Agenda" },
+  { id: "flashback", label: "Flashback" },
   { id: "qa", label: "Q&A" },
   { id: "sponsors", label: "Sponsors" },
   { id: "footer", label: "Contact" },
@@ -82,24 +84,30 @@ export default function Home() {
       {/* Main Snap Container */}
       <main
         ref={mainRef}
-        className="h-screen max-h-screen w-full overflow-y-scroll overflow-x-hidden snap-y snap-mandatory overscroll-y-contain scroll-smooth [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none] relative overflow-visible"
+        className="min-h-[100svh] h-screen max-h-screen w-full overflow-y-scroll overflow-x-hidden snap-y snap-mandatory overscroll-y-contain scroll-smooth [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none] relative overflow-visible"
       >
-        <section id="hero" className="snap-start snap-always shrink-0 h-screen w-full overflow-visible">
+        <section id="hero" className="snap-start snap-always shrink-0 min-h-[100svh] lg:h-screen w-full overflow-visible">
           <Hero />
         </section>
-        <section id="formations" className="snap-start snap-always shrink-0 h-screen w-full overflow-visible">
+        <section id="formations" className="snap-start snap-always shrink-0 min-h-[100svh] lg:h-screen w-full overflow-visible">
           <Formations />
         </section>
-        <section id="agenda" className="snap-start snap-always shrink-0 h-screen w-full overflow-visible">
+        <section id="agenda" className="snap-start snap-always shrink-0 min-h-[100svh] lg:h-screen w-full overflow-visible">
           <Agenda />
         </section>
-        <section id="qa" className="snap-start snap-always shrink-0 h-screen w-full overflow-visible pt-6 md:pt-10">
+        <section id="flashback" className="snap-start snap-always shrink-0 min-h-[100svh] lg:h-screen w-full overflow-visible relative">
+          <div className="sticky top-0 h-screen w-full">
+            <Flashback />
+          </div>
+        </section>
+        <section id="flashback-anchor" className="snap-start snap-always shrink-0 min-h-[100svh] lg:h-screen w-full overflow-visible" aria-hidden="true" />
+        <section id="qa" className="snap-start snap-always shrink-0 min-h-[100svh] lg:h-screen w-full overflow-visible pt-6 md:pt-10">
           <Questions />
         </section>
-        <section id="sponsors" className="snap-start snap-always shrink-0 h-screen w-full overflow-visible">
+        <section id="sponsors" className="snap-start snap-always shrink-0 min-h-[100svh] lg:h-screen w-full overflow-visible">
           <Sponsors />
         </section>
-        <section id="footer" className="snap-start snap-always shrink-0 h-screen w-full overflow-visible">
+        <section id="footer" className="snap-start snap-always shrink-0 min-h-[100svh] lg:h-screen w-full overflow-visible">
           <Footer />
         </section>
       </main>

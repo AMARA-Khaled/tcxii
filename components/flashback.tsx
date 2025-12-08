@@ -32,11 +32,18 @@ function SafeImage({ src, alt, width, height, className, ...props }: any) {
     )
 }
 
-export default function Flashback() {
+type FlashbackProps = {
+    offsetY?: string | number
+}
+
+export default function Flashback({ offsetY = 0 }: FlashbackProps) {
     return (
-        <section className="relative w-full min-h-screen bg-[#0033FF] text-white py-12 md:py-20 overflow-hidden">
+        <section className="relative w-full h-full bg-[#0033FF] text-white py-12 md:py-20 overflow-visible flex items-center">
             {/* Main Content */}
-            <div className="relative z-20 w-full max-w-[1400px] mx-auto px-6 md:px-12">
+            <div
+                className="relative z-20 w-full max-w-[1400px] mx-auto px-6 md:px-12 h-full flex flex-col justify-center"
+                style={offsetY ? { transform: `translateY(${offsetY})` } : undefined}
+            >
                 {/* Title */}
                 <div className="text-center mb-12 md:mb-16 relative z-30">
                     <h2
@@ -48,7 +55,7 @@ export default function Flashback() {
                 </div>
 
                 {/* Content Container */}
-                <div className="relative min-h-[1200px] md:min-h-[1000px] lg:min-h-[1100px]">
+                <div className="relative w-full h-full overflow-visible">
                     {/* Group Photos - Polaroid Style */}
                     <div className="relative w-full h-full">
                         {/* Photo 1 - Center Left */}

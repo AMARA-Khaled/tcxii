@@ -38,7 +38,7 @@ export default function Formations() {
 
                     {/* --- 3. STAR (Background Center) --- */}
                     {/* Centered behind the book - extends to next section */}
-                    <div className="absolute left-1/2 top-[15%] -translate-x-1/2 -translate-y-1/2 z-5 w-[110%] sm:w-[120%] max-w-[700px] md:max-w-[800px] lg:max-w-[1000px] pointer-events-none">
+                    <div className="absolute left-1/2 top-[22%] md:top-[15%] -translate-x-1/2 -translate-y-1/2 z-15 w-[110%] sm:w-[120%] max-w-[700px] md:max-w-[800px] lg:max-w-[1000px] pointer-events-none">
                         <div className="w-full h-full animate-[spin_20s_linear_infinite]">
                             <Image
                                 src="/images/star.png"
