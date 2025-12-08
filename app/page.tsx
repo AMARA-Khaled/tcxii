@@ -82,24 +82,24 @@ export default function Home() {
       {/* Main Snap Container */}
       <main
         ref={mainRef}
-        className="h-screen w-full overflow-y-scroll snap-y snap-mandatory scroll-smooth [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]"
+        className="h-screen w-full overflow-y-scroll snap-y snap-mandatory scroll-smooth [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none] relative overflow-visible"
       >
-        <section id="hero" className="snap-start snap-always shrink-0 h-screen w-full">
+        <section id="hero" className="snap-start snap-always shrink-0 h-screen w-full overflow-visible">
           <Hero />
         </section>
-        <section id="formations" className="snap-start snap-always shrink-0 min-h-screen w-full">
+        <section id="formations" className="snap-start snap-always shrink-0 h-screen w-full overflow-visible">
           <Formations />
         </section>
-        <section id="agenda" className="snap-start snap-always shrink-0 min-h-screen w-full">
+        <section id="agenda" className="snap-start snap-always shrink-0 h-screen w-full overflow-visible">
           <Agenda />
         </section>
-        <section id="qa" className="snap-start snap-always shrink-0 min-h-screen w-full">
+        <section id="qa" className="snap-start snap-always shrink-0 h-screen w-full overflow-visible">
           <Questions />
         </section>
-        <section id="sponsors" className="snap-start snap-always shrink-0 min-h-screen w-full">
+        <section id="sponsors" className="snap-start snap-always shrink-0 h-screen w-full overflow-visible">
           <Sponsors />
         </section>
-        <section id="footer" className="snap-start snap-always shrink-0 min-h-screen w-full">
+        <section id="footer" className="snap-start snap-always shrink-0 h-screen w-full overflow-visible">
           <Footer />
         </section>
       </main>

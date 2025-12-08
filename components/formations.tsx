@@ -4,7 +4,7 @@ import Image from "next/image"
 
 export default function Formations() {
     return (
-        <section className="relative w-full min-h-screen bg-[#0033FF] text-white py-12 md:py-20 overflow-hidden flex flex-col items-center justify-center">
+        <section className="relative w-full min-h-screen bg-[#0033FF] text-white py-12 md:py-20 overflow-visible flex flex-col items-center justify-center">
 
             {/* Main Container constrained to keep elements grouped like the image */}
             <div className="relative w-full max-w-[1200px] mx-auto px-4 flex flex-col items-center">
@@ -26,7 +26,7 @@ export default function Formations() {
 
                     {/* --- 2. MEGAPHONE (Left Side) --- */}
                     {/* Positioned absolute to the left edge of the viewport */}
-                    <div className="absolute left-[calc(50%_-_50vw)] -translate-x-1/3 top-[-5%] md:top-[15%] z-30 w-48 sm:w-64 md:w-80 lg:w-96 transform -rotate-12">
+                    <div className="absolute left-[calc(50%_-_50vw)] -translate-x-1/3 top-[-15%] md:top-[5%] z-30 w-48 sm:w-64 md:w-80 lg:w-96 transform -rotate-12">
                         <Image
                             src="/images/megaphone.png"
                             alt="Megaphone"
@@ -37,8 +37,8 @@ export default function Formations() {
                     </div>
 
                     {/* --- 3. STAR (Background Center) --- */}
-                    {/* Centered behind the book */}
-                    <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10 w-[110%] sm:w-[120%] max-w-[700px] md:max-w-[800px] lg:max-w-[1000px]">
+                    {/* Centered behind the book - extends to next section */}
+                    <div className="absolute left-1/2 top-[15%] -translate-x-1/2 -translate-y-1/2 z-5 w-[110%] sm:w-[120%] max-w-[700px] md:max-w-[800px] lg:max-w-[1000px] pointer-events-none">
                         <div className="w-full h-full animate-[spin_20s_linear_infinite]">
                             <Image
                                 src="/images/star.png"
@@ -52,7 +52,7 @@ export default function Formations() {
 
                     {/* --- 4. BOOK (Center Foreground) --- */}
                     {/* The main focal point */}
-                    <div className="relative z-20 w-[100vw] max-w-[500px] md:max-w-[550px] lg:max-w-[700px] transition-transform duration-500 hover:scale-105">
+                    <div className="absolute z-20 w-[100vw] max-w-[500px] md:max-w-[550px] lg:max-w-[700px] transition-transform duration-500 hover:scale-105 left-1/2 top-[38%] -translate-x-1/2 -translate-y-1/2">
                         <Image
                             src="/images/book.png"
                             alt="Formation Book"

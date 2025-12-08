@@ -201,7 +201,7 @@ export const Agenda = () => {
   };
 
   return (
-    <section className="relative w-full min-h-screen bg-[#003fef] text-white py-12 md:py-20 overflow-hidden">
+    <section className="relative w-full min-h-screen bg-[#003fef] text-white py-12 md:py-20 overflow-visible">
       {/* Scrolling text bands background */}
       <div className="absolute inset-0 flex flex-col justify-center pointer-events-none select-none z-10">
         <MarqueeBand direction="left" speed={40} opacity={0.08} />
