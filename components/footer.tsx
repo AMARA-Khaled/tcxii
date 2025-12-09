@@ -3,13 +3,13 @@ import Image from "next/image"
 
 export default function Footer() {
     return (
-        <footer className="min-h-screen flex flex-col justify-center w-full bg-[#111111] text-white py-12 px-6 md:px-12 lg:px-16">
+        <footer className="min-h-screen flex flex-col justify-center w-full bg-[#111111] text-white  py-12 px-6 md:px-12 lg:px-16">
             {/* Version Mobile */}
             <div className="flex flex-col gap-8 md:hidden">
                 {/* 1. Titre Training Camp */}
                 <div className="text-left">
                     <h2 className="text-2xl text-white font-bold mb-4" style={{ fontFamily: "'UnisonPro', sans-serif" }}>
-                        Training Camp XII : Libérez l'Innovation
+                        Training Camp XII : Libérez l&apos;Innovation
                     </h2>
                     <p className="text-gray-400 text-sm" style={{ fontFamily: "'Jura', sans-serif" }}>
                         Prêt(e) à relever le défi ? Rejoignez-nous pour transformer vos idées en réalité.
@@ -62,7 +62,7 @@ export default function Footer() {
                 {/* Colonne gauche - Haut */}
                 <div className="text-left">
                     <h2 className="text-3xl lg:text-4xl text-white font-bold mb-8 max-w-2xl" style={{ fontFamily: "'UnisonPro', sans-serif" }}>
-                        Training Camp XII : Libérez l'Innovation
+                        Training Camp XII : Libérez l&apos;Innovation
                     </h2>
                     <p className="text-gray-400 text-sm" style={{ fontFamily: "'Jura', sans-serif" }}>
                         Prêt(e) à relever le défi ? Rejoignez-nous pour transformer vos idées en réalité.
@@ -80,7 +80,7 @@ export default function Footer() {
                     <div className="text-sm text-left">
                         <p className="text-xl" style={{ fontFamily: "'UnisonPro', sans-serif" }}>We Act For Impact</p>
                         <p className="text-gray-400 mt-1 text-sm">
-                            Ecole Nationale Supérieure d'Informatique (ESI ex.INI), Alger, Oued Smar 16309
+                            Ecole Nationale Supérieure d&apos;Informatique (ESI ex.INI), Alger, Oued Smar 16309
                         </p>
                     </div>
                 </div>

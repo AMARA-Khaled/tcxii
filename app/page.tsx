@@ -7,6 +7,7 @@ import Flashback from "@/components/flashback"
 import Questions from "@/components/questions"
 import Footer from "@/components/footer"
 import Sponsors from "@/components/sponsors"
+import Games from "@/components/games"
 import { Agenda } from "@/components/agenda"
 
 const SECTIONS = [
@@ -109,6 +110,9 @@ export default function Home() {
         </section>
         <section id="footer" className="snap-start snap-always shrink-0 min-h-[100svh] lg:h-screen w-full overflow-visible">
           <Footer />
+        </section>
+        <section className="snap-start snap-always shrink-0 min-h-[100svh] lg:h-screen w-full overflow-visible bg-[#111111]">
+            <Games />
         </section>
       </main>
     </>
