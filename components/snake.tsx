@@ -338,7 +338,7 @@ export default function Snake() {
                 {/* Start overlay */}
                 {!isPlaying && !isGameOver && (
                     <div className="absolute inset-0 flex flex-col items-center justify-center bg-gray-900 z-10 h-sync">
-                        <span className="text-green-400 text-sm md:text-lg font-bold crt-text">SNAKE</span>
+                        <span className="text-[#003FEF] text-sm md:text-lg font-bold crt-text">SNAKE</span>
                         <span className="text-gray-400 text-xs mt-1 crt-text">Press Space or Tap to Play</span>
                     </div>
                 )}
