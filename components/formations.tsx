@@ -4,7 +4,7 @@ import Image from "next/image"
 
 export default function Formations() {
   return (
-    <section className="relative w-full min-h-screen bg-[#0033FF] overflow-hidden flex flex-col items-center justify-center">
+    <section className="relative w-full min-h-screen bg-[#0033FF] overflow-visible flex flex-col items-center justify-center">
       
       {/* TITRE */}
       <h2
@@ -21,7 +21,7 @@ export default function Formations() {
         <div className="bg-[#5D9DFB] text-white p-6 shadow-xl hover:scale-105 transition-transform">
           <h3 className="text-2xl font-bold mb-3">Frontend</h3>
           <p className="mb-2 text-sm">
-            Développement d'interfaces web interactives et responsives.
+            Développement d&apos;interfaces web interactives et responsives.
           </p>
           <p className="text-xs">
             Prérequis : HTML, CSS, JavaScript de base.
@@ -35,7 +35,7 @@ export default function Formations() {
             Gestion des serveurs, bases de données et API pour les applications web.
           </p>
           <p className="text-xs">
-            Prérequis : JavaScript ou PHP, notions de bases de données.
+            Prérequis : Python, notions fondamentales du web, protocole HTTP et requêtes–réponses.
           </p>
         </div>
 
@@ -43,10 +43,10 @@ export default function Formations() {
         <div className="bg-[#5D9DFB] text-white p-6 shadow-xl hover:scale-105 transition-transform">
           <h3 className="text-2xl font-bold mb-3">AI Agentic</h3>
           <p className="mb-2 text-sm">
-            Création d'agents intelligents et systèmes d'IA autonomes.
+            Création d&apos;agents intelligents et systèmes d&apos;IA autonomes.
           </p>
           <p className="text-xs">
-            Prérequis : Python, notions d'apprentissage automatique.
+            Prérequis : Python, bases en IA/LLM, compréhension des communications web (APIs, webhooks).
           </p>
         </div>
 
@@ -54,7 +54,7 @@ export default function Formations() {
         <div className="bg-[#5D9DFB] text-white p-6 shadow-xl hover:scale-105 transition-transform">
           <h3 className="text-2xl font-bold mb-3">UI/UX Design</h3>
           <p className="mb-2 text-sm">
-            Conception d'interfaces et d'expériences utilisateurs efficaces et attractives.
+            Conception d&apos;interfaces et d&apos;expériences utilisateurs efficaces et attractives.
           </p>
           <p className="text-xs">
             Prérequis : Sens artistique, outils de design (Figma, Adobe XD).
@@ -64,8 +64,8 @@ export default function Formations() {
       </div>
 
       {/* ÉTOILE CENTRALE */}
-      <div className="absolute inset-0 flex items-center justify-center z-0 pointer-events-none">
-        <div className="relative w-[900px] h-[900px]">
+      <div className="absolute inset-0 flex items-center justify-center z-0 pointer-events-none -translate-y-[15%]">
+        <div className="relative w-[900px] h-[900px] animate-[spin_20s_linear_infinite]">
           <Image
             src="/images/star.png"
             alt="Star Background"

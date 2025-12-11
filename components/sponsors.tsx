@@ -75,8 +75,11 @@ export default function Sponsors() {
                             <h3 className="hidden md:block text-3xl sm:text-4xl md:text-4xl lg:text-5xl font-black font-unison" style={{ fontFamily: "'UnisonPro', sans-serif" }}>
                                 SAMSUNG
                             </h3>
-                            <p className="text-base sm:text-lg md:text-xl lg:text-2xl font-bold">
-                                Notre partenaire sur l'année, on héberge sur Octenium l'ensemble de nos projets
+                            <p className="text-base hidden md:block sm:text-lg md:text-xl lg:text-2xl font-bold">
+                                Samsung, leader technologique, nous soutient en tant que sponsor et appuie nos innovations.
+                            </p>
+                            <p className="text-base md:hidden  sm:text-lg md:text-xl lg:text-2xl font-bold md:text-left">
+                                Notre partenaire sur l&apos;année, on héberge sur Octenium l&apos;ensemble de nos projets
                             </p>
                         </div>
                     </div>
@@ -91,8 +94,11 @@ export default function Sponsors() {
                             <h3 className="hidden md:block md:text-left text-3xl sm:text-4xl md:text-4xl lg:text-5xl font-black font-unison" style={{ fontFamily: "'UnisonPro', sans-serif" }}>
                                 OCTENIUM
                             </h3>
-                            <p className="text-base sm:text-lg md:text-xl lg:text-2xl font-bold md:text-left">
-                                Notre partenaire sur l'année, on héberge sur Octenium l'ensemble de nos projets
+                            <p className="text-base hidden md:block sm:text-lg md:text-xl lg:text-2xl font-bold md:text-left">
+                                Notre partenaire sur l&apos;année, on héberge sur Octenium l&apos;ensemble de nos projets
+                            </p>
+                            <p className="text-base md:hidden sm:text-lg md:text-xl lg:text-2xl font-bold">
+                                Samsung, leader technologique, nous soutient en tant que sponsor et appuie nos innovations.
                             </p>
                         </div>
                         {/* Logo Samsung */}

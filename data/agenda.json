@@ -3,60 +3,55 @@
         {
             "id": 1,
             "title": "DAY ONE",
-            "date": "VENDREDI 19 NOVEMBRE",
+            "date": "DIMANCHE 21/12/2025",
             "events": [
                 {
-                    "time": "8H",
+                    "time": "8:30",
                     "title": "CHECK-IN"
                 },
                 {
-                    "time": "9H",
-                    "title": "CÉRÉMONIE"
+                    "time": "9:00",
+                    "title": "CÉREMONIE D'OUVERTURE"
                 },
                 {
-                    "time": "10H",
-                    "title": "TEAMBUILDING"
+                    "time": "9:30",
+                    "title": "TEAM BUILDING"
                 },
                 {
-                    "time": "11H",
-                    "title": "FORMATION"
+                    "time": "10:00",
+                    "title": "FORMATIONS"
                 },
                 {
-                    "time": "12H",
+                    "time": "12:30",
                     "title": "PAUSE DEJ"
                 },
                 {
-                    "time": "13H",
-                    "title": "FORMATION"
+                    "time": "13:30",
+                    "title": "FORMATIONS"
                 },
                 {
-                    "time": "8H",
+                    "time": "17:00",
                     "title": "PAUSE CAFÉ",
                     "column": 2
                 },
                 {
-                    "time": "9H",
-                    "title": "ANNONCE CAHIER DE CHARGE",
+                    "time": "17:30",
+                    "title": "RÉUNION CAHIER DE CHARGE",
                     "column": 2
                 },
                 {
-                    "time": "10H",
-                    "title": "KICK OFF",
+                    "time": "18:00",
+                    "title": "TRAVAIL",
                     "column": 2
                 },
                 {
-                    "time": "8H",
+                    "time": "20:00",
                     "title": "PAUSE DINER",
                     "column": 2
                 },
                 {
-                    "time": "9H",
-                    "title": "HACK",
-                    "column": 2
-                },
-                {
-                    "time": "9H",
-                    "title": "PAUSE CAFÉ",
+                    "time": "21:00",
+                    "title": "TRAVAIL",
                     "column": 2
                 }
             ]
@@ -64,60 +59,50 @@
         {
             "id": 2,
             "title": "DAY TWO",
-            "date": "SAMEDI 20 NOVEMBRE",
+            "date": "LUNDI 22/12/2025",
             "events": [
                 {
-                    "time": "8H",
-                    "title": "RÉVEIL"
-                },
-                {
-                    "time": "9H",
-                    "title": "HACK"
-                },
-                {
-                    "time": "10H",
+                    "time": "1:00",
                     "title": "PAUSE CAFÉ"
                 },
                 {
-                    "time": "11H",
-                    "title": "HACK"
+                    "time": "2:00",
+                    "title": "TRAVAIL"
                 },
                 {
-                    "time": "12H",
+                    "time": "8:30",
+                    "title": "PAUSE CAFÉ"
+                },
+                {
+                    "time": "9:00",
+                    "title": "FORMATIONS"
+                },
+                {
+                    "time": "12:00",
                     "title": "PAUSE DEJ"
                 },
                 {
-                    "time": "13H",
-                    "title": "HACK"
+                    "time": "13:00",
+                    "title": "TRAVAIL"
                 },
                 {
-                    "time": "14H",
+                    "time": "16:30",
                     "title": "PAUSE CAFÉ",
                     "column": 2
                 },
                 {
-                    "time": "15H",
-                    "title": "HACK",
+                    "time": "17:00",
+                    "title": "TRAVAIL",
                     "column": 2
                 },
                 {
-                    "time": "18H",
+                    "time": "20:00",
                     "title": "PAUSE DINER",
                     "column": 2
                 },
                 {
-                    "time": "20H",
-                    "title": "HACK",
-                    "column": 2
-                },
-                {
-                    "time": "23H",
-                    "title": "PAUSE CAFÉ",
-                    "column": 2
-                },
-                {
-                    "time": "00H",
-                    "title": "HACK ALL NIGHT",
+                    "time": "21:00",
+                    "title": "TRAVAIL",
                     "column": 2
                 }
             ]
@@ -125,60 +110,41 @@
         {
             "id": 3,
             "title": "DAY THREE",
-            "date": "DIMANCHE 21 NOVEMBRE",
+            "date": "MARDI 23/12/2025",
             "events": [
                 {
-                    "time": "6H",
-                    "title": "RÉVEIL"
-                },
-                {
-                    "time": "7H",
+                    "time": "1:00",
                     "title": "PAUSE CAFÉ"
                 },
                 {
-                    "time": "8H",
-                    "title": "DERNIERS AJUSTEMENTS"
+                    "time": "2:00",
+                    "title": "TRAVAIL"
                 },
                 {
-                    "time": "9H",
-                    "title": "SOUMISSION"
+                    "time": "8:00",
+                    "title": "PAUSE CAFÉ"
                 },
                 {
-                    "time": "10H",
-                    "title": "PAUSE"
+                    "time": "10:00",
+                    "title": "REMISE TRAVAUX"
                 },
                 {
-                    "time": "11H",
-                    "title": "PRÉSENTATIONS"
+                    "time": "10:00",
+                    "title": "PRÉPARATION DES PRÉSENTATIONS"
                 },
                 {
-                    "time": "12H",
-                    "title": "DÉLIBÉRATION",
+                    "time": "13:00",
+                    "title": "PREMIÈRE PARTIE",
                     "column": 2
                 },
                 {
-                    "time": "13H",
-                    "title": "PAUSE DEJ",
+                    "time": "15:00",
+                    "title": "DEUXIÈME PARTIE",
                     "column": 2
                 },
                 {
-                    "time": "14H",
-                    "title": "RÉSULTATS",
-                    "column": 2
-                },
-                {
-                    "time": "15H",
-                    "title": "CÉRÉMONIE DE CLÔTURE",
-                    "column": 2
-                },
-                {
-                    "time": "16H",
-                    "title": "PHOTOS",
-                    "column": 2
-                },
-                {
-                    "time": "17H",
-                    "title": "DÉPART",
+                    "time": "17:00",
+                    "title": "CÉRÉMONIE DE CLOTURE",
                     "column": 2
                 }
             ]

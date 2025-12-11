@@ -94,7 +94,7 @@ export default function Home() {
         <section id="hero" className="snap-start snap-always shrink-0 min-h-[100svh] lg:min-h-screen lg:max-h-[105vh] w-full overflow-hidden">
           <Hero />
         </section>
-        <section id="formations" className="snap-start snap-always shrink-0 min-h-[100svh] lg:min-h-screen lg:max-h-[105vh] w-full overflow-hidden">
+        <section id="formations" className="snap-start snap-always shrink-0 min-h-[100svh] lg:min-h-screen lg:max-h-[105vh] w-full overflow-visible">
           <Formations />
         </section>
         <section id="agenda" className="snap-start snap-always shrink-0 min-h-[100svh] lg:min-h-screen lg:max-h-[105vh] w-full overflow-hidden">

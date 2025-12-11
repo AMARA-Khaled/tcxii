@@ -70,7 +70,7 @@ export default function Questions() {
             </div>
 
             {/* Interactive Keys at Bottom */}
-            <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex gap-8 md:gap-12 z-30">
+            <div className="absolute bottom-1 left-1/2 -translate-x-1/2 flex gap-8 md:gap-12 z-30">
                 {/* Key T with Lightning */}
                 <div className="relative">
                     <div className="transform rotate-[-10deg] hover:scale-110 transition-transform duration-300 cursor-pointer">

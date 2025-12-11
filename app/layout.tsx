@@ -35,6 +35,8 @@ export const metadata: Metadata = {
         url: "/icon.svg",
         type: "image/svg+xml",
       },
+      { url: "/etic-logo.svg", sizes: "any" },
+      { url: "/etic-logo.svg", type: "image/x-icon" },
     ],
     apple: "/apple-icon.png",
   },

@@ -1,19 +1,19 @@
 {
     "questions": [
         {
-            "question": "EST CE JE PEUX M’INSCRIRE EN ETANT DEBUTANT ?",
+            "question": "Est-ce réservé aux étudiants de l’ESI ?",
             "imagePath": "/images/button1.png",
-            "answer": "Tant que vous respectez et vous remplissez les cases des prérequis OUI ! sans aucun souscis ."
+            "answer": "Non, tous les étudiants des écoles et universités peuvent participer."
         },
         {
-            "question": "EST CE JE PEUX M’INSCRIRE EN ETANT DEBUTANT ?",
+            "question": "Je suis débutant(e), puis-je participer ? Dois-je venir en équipe ?",
             "imagePath": "/images/button1.png",
-            "answer": "Tant que vous respectez et vous remplissez les cases des prérequis OUI ! sans aucun souscis ."
+            "answer": "Oui, tout niveau est bienvenu. Non, les équipes se forment sur place, mais vous pouvez être dans la même équipe que votre binôme en choisissant la même formation. "
         },
         {
-            "question": "EST CE JE PEUX M’INSCRIRE EN ETANT DEBUTANT ?",
+            "question": "Que dois-je apporter ?",
             "imagePath": "/images/button1.png",
-            "answer": "Tant que vous respectez et vous remplissez les cases des prérequis OUI ! sans aucun souscis ."
+            "answer": "Votre laptop, chargeur, écouteurs, vêtements chauds et confortables, oreiller, couverture, parapluie, et tout ce qui vous permet d’être à l’aise."
         }
     ]
 }

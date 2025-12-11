@@ -96,8 +96,8 @@ const TVContent = ({
   day: (typeof agendaData.days)[0];
   isChanging: boolean;
 }) => {
-  const leftColumnEvents = day.events.filter((e) => !e.column || e.column === 1).slice(0, 6);
-  const rightColumnEvents = day.events.filter((e) => e.column === 2).slice(0, 6);
+  const leftColumnEvents = day.events.filter((e) => !e.column || e.column === 1).slice(0, 8);
+  const rightColumnEvents = day.events.filter((e) => e.column === 2).slice(0, 8);
 
   return (
     <div
@@ -134,7 +134,7 @@ const TVContent = ({
                 {event.time}
               </span>
               <span
-                className="text-white text-[8px] md:text-base lg:text-lg font-medium leading-tight whitespace-nowrap overflow-hidden text-ellipsis max-w-full"
+                className="text-white text-[8px] md:text-base lg:text-lg font-medium leading-tight"
                 style={{ fontFamily: "'Jura', sans-serif" }}
               >
                 {event.title}
@@ -154,7 +154,7 @@ const TVContent = ({
                 {event.time}
               </span>
               <span
-                className="text-white text-[8px] md:text-base lg:text-lg font-medium leading-tight whitespace-nowrap overflow-hidden text-ellipsis max-w-full"
+                className="text-white text-[8px] md:text-base lg:text-lg font-medium leading-tight"
                 style={{ fontFamily: "'Jura', sans-serif" }}
               >
                 {event.title}
@@ -259,7 +259,7 @@ export const Agenda = () => {
 
               {/* Content Layer - Positioned for text alignment */}
               <div
-                className="absolute z-0 overflow-hidden top-[12%] left-[12%] w-[50%] h-[66%] rounded-lg"
+                className="absolute z-0 overflow-hidden top-[12%] left-[8%] w-[58%] h-[66%] rounded-lg"
               >
                 {/* Actual content */}
                 <div className="relative w-full h-full h-sync">

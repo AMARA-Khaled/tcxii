@@ -18,7 +18,7 @@ export default function LandingPage() {
         <div className="flex-1 w-full max-w-3xl">
           <div className="mb-8">
             <Image
-              src="/images/logo.png"
+              src="/images/Group 213.svg"
               alt="Training Camp XI Logo"
               width={900}
               height={202}
@@ -33,16 +33,16 @@ export default function LandingPage() {
               className="text-xl md:text-3xl font-bold tracking-widest uppercase leading-tight"
               style={{ fontFamily: "'unisonPro', sans-serif", letterSpacing: '-0.7px' }}
             >
-              À L'ÉCOLE NATIONALE
+              À L&apos;ÉCOLE NATIONALE
               <br />
-              SUPÉRIEURE D'INFORMATIQUE
+              SUPÉRIEURE D&apos;INFORMATIQUE
             </p>
           </div>
 
           {/* Date */}
           <div className="mt-6 ml-1">
             <p style={{ fontSize: '26px', fontFamily: "'jura', sans-serif" }}>
-              du 12 au 14 décembre 2025
+              du 21 au 23 décembre 2025
             </p>
           </div>
         </div>
