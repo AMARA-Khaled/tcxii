@@ -57,7 +57,7 @@ export default function Formations() {
             Conception d&apos;interfaces et d&apos;expériences utilisateurs efficaces et attractives.
           </p>
           <p className="text-xs">
-            Prérequis : Sens artistique, outils de design (Figma, Adobe XD).
+            Prérequis : résolution de problèmes,  empathie et envie d’apprendre.
           </p>
         </div>
 
