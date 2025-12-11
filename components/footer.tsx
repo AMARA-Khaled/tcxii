@@ -3,7 +3,7 @@ import Image from "next/image"
 
 export default function Footer() {
     return (
-        <footer className="min-h-screen flex flex-col justify-center w-full bg-[#111111] text-white  py-12 px-6 md:px-12 lg:px-16">
+        <footer className="h-full flex flex-col justify-center w-full bg-[#111111] text-white  py-12 px-6 md:px-12 lg:px-16">
             {/* Version Mobile */}
             <div className="flex flex-col gap-8 md:hidden">
                 {/* 1. Titre Training Camp */}

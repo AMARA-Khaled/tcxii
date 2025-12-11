@@ -199,9 +199,8 @@ export const Agenda = () => {
     // Resume auto-rotation after 15 seconds of inactivity
     setTimeout(() => setIsPaused(false), 15000);
   };
-
   return (
-    <section className="relative w-full h-screen bg-[#003fef] text-white overflow-visible flex items-center">
+    <section className="relative w-full h-full bg-[#003fef] text-white overflow-visible flex items-center">
       {/* Scrolling text bands background */}
       <div className="absolute inset-0 flex flex-col justify-center pointer-events-none select-none z-10">
         <MarqueeBand direction="left" speed={40} opacity={0.08} />
@@ -219,7 +218,7 @@ export const Agenda = () => {
       {/* Content */}
       <div className="relative z-10 max-w-[1400px] mx-auto px-4 md:px-12">
         {/* Title */}
-        <div className="text-center mb-8 md:mb-16 relative z-30">
+        <div className="text-center mb-8 md:mb-16">
           <h2
             className="text-4xl md:text-6xl lg:text-7xl font-black inline-block relative"
             style={{ fontFamily: "'UnisonPro', sans-serif" }}
@@ -318,4 +317,4 @@ export const Agenda = () => {
       </div>
     </section>
   );
-};
+}

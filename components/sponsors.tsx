@@ -4,7 +4,7 @@ import Image from "next/image"
 
 export default function Sponsors() {
     return (
-        <section className="relative w-full min-h-screen bg-[#0033FF] text-white py-20 px-6 md:px-12 overflow-hidden">
+        <section className="relative w-full h-full bg-[#0033FF] text-white py-20 px-6 md:px-12 overflow-hidden">
             {/* Scanlines effect */}
             {/* Lightning bolts background */}
             <div className="absolute inset-0 z-0 pointer-events-none">

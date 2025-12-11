@@ -5,15 +5,15 @@ import Navbar from "./navbar"
 
 export default function LandingPage() {
   return (
-    <div className="relative w-full min-h-screen overflow-hidden bg-[#0033FF] text-white selection:bg-red-500 selection:text-white">
+    <div className="relative w-full h-full overflow-hidden bg-[#0033FF] text-white selection:bg-red-500 selection:text-white">
       {/* Background Elements */}
-     
+
 
       {/* Header with Navigation */}
       <Navbar />
 
       {/* Main Content */}
-      <main className="relative z-20 px-6 md:px-12 pt-12 pb-20 flex flex-col lg:flex-row items-start justify-between gap-12 max-w-[1400px] mx-auto">
+      <main className="relative z-20 px-6 md:px-12 pt-12 pb-20 flex flex-col lg:flex-row items-start justify-between gap-12 max-w-[1400px] mx-auto h-full">
         {/* Left Content - Typography */}
         <div className="flex-1 w-full max-w-3xl">
           <div className="mb-8">
