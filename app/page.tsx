@@ -25,21 +25,25 @@ export default function Home() {
   const mainRef = useRef<HTMLElement>(null)
 
   useEffect(() => {
+    const main = mainRef.current
+    if (!main) return
+
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting) {
+          if (entry.isIntersecting && entry.target.id) {
             setActiveId(entry.target.id)
           }
         })
       },
-      { threshold: 0.5 }
+      { 
+        root: main,
+        threshold: 0.5,
+        rootMargin: "0px"
+      }
     )
 
-    const main = mainRef.current
-    if (!main) return
-
-    const sectionElements = main.querySelectorAll("section")
+    const sectionElements = main.querySelectorAll("section[id]")
     sectionElements.forEach((section) => observer.observe(section))
 
     return () => observer.disconnect()
@@ -66,7 +70,7 @@ export default function Home() {
             aria-label={`Scroll to ${section.label}`}
           >
             <span
-              className={`text-sm font-bold uppercase tracking-wider transition-all duration-300 opacity-0 group-hover:opacity-100 ${activeId === section.id ? "text-red-500 opacity-100" : "text-white"
+              className={`text-sm font-bold uppercase tracking-wider transition-all duration-300 opacity-0 group-hover:opacity-100 "text-white"
                 }`}
               style={{ fontFamily: "'UnisonPro', sans-serif" }}
             >
@@ -105,7 +109,7 @@ export default function Home() {
         <section id="sponsors" className="snap-start snap-always shrink-0 min-h-[100svh] lg:min-h-screen lg:max-h-[105vh] w-full overflow-hidden">
           <Sponsors />
         </section>
-        <section id="footer" className="snap-start snap-always shrink-0 min-h-[100svh] lg:min-h-screen lg:max-h-[105vh] w-full overflow-hidden">
+        <section id="footer" className="snap-start snap-always shrink-0 min-h-[100svh] lg:min-h-screen lg:max-h-[105vh] w-full bg-[#111111] overflow-hidden">
           <Footer />
         </section>
         <section className="snap-start snap-always shrink-0 min-h-[100svh] lg:h-screen w-full overflow-visible bg-[#111111]">

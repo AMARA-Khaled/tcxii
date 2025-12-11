@@ -88,7 +88,7 @@ export default function Sponsors() {
                             <h3 className="text-3xl sm:text-4xl md:text-4xl lg:text-5xl font-black font-unison md:hidden" style={{ fontFamily: "'UnisonPro', sans-serif" }}>
                                 SAMSUNG
                             </h3>
-                            <h3 className="hidden md:block text-3xl sm:text-4xl md:text-4xl lg:text-5xl font-black font-unison" style={{ fontFamily: "'UnisonPro', sans-serif" }}>
+                            <h3 className="hidden md:block md:text-left text-3xl sm:text-4xl md:text-4xl lg:text-5xl font-black font-unison" style={{ fontFamily: "'UnisonPro', sans-serif" }}>
                                 OCTENIUM
                             </h3>
                             <p className="text-base sm:text-lg md:text-xl lg:text-2xl font-bold md:text-left">

@@ -1,9 +1,17 @@
 
+"use client";
 import Image from "next/image"
+import Link from "next/link"
+import { FaInstagram, FaFacebook, FaLinkedin, FaTiktok } from "react-icons/fa"
 
 export default function Footer() {
+    const scrollToSection = (id: string) => {
+        const element = document.getElementById(id);
+        element?.scrollIntoView({ behavior: "smooth" });
+    };
+
     return (
-        <footer className="h-full flex flex-col justify-center w-full bg-[#111111] text-white  py-12 px-6 md:px-12 lg:px-16">
+        <footer className="h-full flex flex-col justify-center w-full bg-[#111111] text-white py-36 px-6 md:px-12 lg:px-16">
             {/* Version Mobile */}
             <div className="flex flex-col gap-8 md:hidden">
                 {/* 1. Titre Training Camp */}
@@ -19,24 +27,27 @@ export default function Footer() {
                 {/* 2. Section Formations/Contact */}
                 <div className="flex flex-row gap-12 justify-start text-sm" style={{ fontFamily: "'Jura', sans-serif" }}>
                     <div className="flex flex-col gap-4 text-left">
-                        <p className="hover:text-red-400 transition-colors cursor-pointer">Formations</p>
-                        <p className="hover:text-red-400 transition-colors cursor-pointer">Agenda</p>
-                        <p className="hover:text-red-400 transition-colors cursor-pointer">Flashback</p>
-                        <p className="hover:text-red-400 transition-colors cursor-pointer">Q&A</p>
+                        <p className="hover:text-red-400 transition-colors cursor-pointer" onClick={() => scrollToSection("formations")}>Formations</p>
+                        <p className="hover:text-red-400 transition-colors cursor-pointer" onClick={() => scrollToSection("agenda")}>Agenda</p>
+                        <p className="hover:text-red-400 transition-colors cursor-pointer" onClick={() => scrollToSection("flashback")}>Flashback</p>
+                        <p className="hover:text-red-400 transition-colors cursor-pointer" onClick={() => scrollToSection("qa")}>Q&A</p>
                     </div>
                     <div className="flex flex-col gap-4 text-left">
                         <p className="font-semibold">Contact</p>
                         <p className="text-gray-400">etic@esi.dz</p>
                         <div className="flex flex-row gap-3 mt-2">
-                            <a href="#" className="hover:scale-110 transition-transform">
-                                <Image src="/images/SOCIALS/facebook.png" alt="Facebook" width={15} height={24} />
-                            </a>
-                            <a href="#" className="hover:scale-110 transition-transform">
-                                <Image src="/images/SOCIALS/instagram.png" alt="Instagram" width={24} height={24} />
-                            </a>
-                            <a href="#" className="hover:scale-110 transition-transform">
-                                <Image src="/images/SOCIALS/github.png" alt="Github" width={24} height={24} />
-                            </a>
+                            <Link href="https://www.instagram.com/etic_club/" target="_blank" className="hover:scale-110 transition-transform">
+                                <FaInstagram size={24} />
+                            </Link>
+                            <Link href="https://www.facebook.com/ETIC.Club/" target="_blank" className="hover:scale-110 transition-transform">
+                                <FaFacebook size={24} />
+                            </Link>
+                            <Link href="https://dz.linkedin.com/company/etic-club" target="_blank" className="hover:scale-110 transition-transform">
+                                <FaLinkedin size={24} />
+                            </Link>
+                            <Link href="https://www.tiktok.com/@etic.club" target="_blank" className="hover:scale-110 transition-transform">
+                                <FaTiktok size={24} />
+                            </Link>
                         </div>
                     </div>
                 </div>
@@ -88,24 +99,27 @@ export default function Footer() {
                 {/* Colonne droite - Bas */}
                 <div className="flex flex-row gap-16 justify-start text-sm" style={{ fontFamily: "'Jura', sans-serif" }}>
                     <div className="flex flex-col gap-4 text-left">
-                        <p className="hover:text-red-400 transition-colors cursor-pointer">Formations</p>
-                        <p className="hover:text-red-400 transition-colors cursor-pointer">Agenda</p>
-                        <p className="hover:text-red-400 transition-colors cursor-pointer">Flashback</p>
-                        <p className="hover:text-red-400 transition-colors cursor-pointer">Q&A</p>
+                        <p className="hover:text-red-400 transition-colors cursor-pointer" onClick={() => scrollToSection("formations")}>Formations</p>
+                        <p className="hover:text-red-400 transition-colors cursor-pointer" onClick={() => scrollToSection("agenda")}>Agenda</p>
+                        <p className="hover:text-red-400 transition-colors cursor-pointer" onClick={() => scrollToSection("flashback")}>Flashback</p>
+                        <p className="hover:text-red-400 transition-colors cursor-pointer" onClick={() => scrollToSection("qa")}>Q&A</p>
                     </div>
                     <div className="flex flex-col gap-4 text-left">
                         <p className="font-semibold">Contact</p>
                         <p className="text-gray-400">etic@esi.dz</p>
                         <div className="flex flex-row gap-3 mt-2">
-                            <a href="#" className="hover:scale-110 transition-transform">
-                                <Image src="/images/SOCIALS/facebook.png" alt="Facebook" width={15} height={24} />
-                            </a>
-                            <a href="#" className="hover:scale-110 transition-transform">
-                                <Image src="/images/SOCIALS/instagram.png" alt="Instagram" width={24} height={24} />
-                            </a>
-                            <a href="#" className="hover:scale-110 transition-transform">
-                                <Image src="/images/SOCIALS/github.png" alt="Github" width={24} height={24} />
-                            </a>
+                            <Link href="https://www.instagram.com/etic_club/" target="_blank" className="hover:scale-110 transition-transform">
+                                <FaInstagram size={24} />
+                            </Link>
+                            <Link href="https://www.facebook.com/ETIC.Club/" target="_blank" className="hover:scale-110 transition-transform">
+                                <FaFacebook size={24} />
+                            </Link>
+                            <Link href="https://dz.linkedin.com/company/etic-club" target="_blank" className="hover:scale-110 transition-transform">
+                                <FaLinkedin size={24} />
+                            </Link>
+                            <Link href="https://www.tiktok.com/@etic.club" target="_blank" className="hover:scale-110 transition-transform">
+                                <FaTiktok size={24} />
+                            </Link>
                         </div>
                     </div>
                 </div>
