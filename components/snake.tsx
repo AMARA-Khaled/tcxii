@@ -9,7 +9,7 @@ type Direction = "UP" | "DOWN" | "LEFT" | "RIGHT"
 type Position = { x: number; y: number }
 
 const GRID_SIZE = 15
-const INITIAL_SPEED = 150
+const INITIAL_SPEED = 200
 
 export default function Snake() {
     const [snake, setSnake] = useState<Position[]>([{ x: 7, y: 7 }])
